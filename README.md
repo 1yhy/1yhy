@@ -99,11 +99,11 @@
 公开发布于 [远栈 StackOnward](https://stackonward.com/) 的最新内容。
 
 <!-- BLOG-POST-LIST:START -->
+- [Browser WASM vs. Server libvips for Image Compression: 31.6% Smaller AVIFs, 215 vs. 960 MiB RAM & Real Codec Pitfalls](https://stackonward.com/posts/browser-wasm-vs-server-libvips-image-compression/) · 2026-12-04
+- [Target-KB Limits, 68% White-Space Padding & Reference Resizing: Real Trade-Offs in Ecommerce Image Pipelines](https://stackonward.com/posts/target-kb-limits-padding-reference-resizing-test/) · 2026-12-04
+- [WebP vs AVIF on 5 Real Product Photos: Why AVIF Won 39.1% on Perfume—and Lost on Coffee Packaging](https://stackonward.com/posts/webp-vs-avif-ecommerce-5-product-photos-test/) · 2026-12-04
 - [iOS App Store Submission Checklist With 187 Checks](https://stackonward.com/posts/ios-app-store-review-checklist/) · 2026-11-15
 - [Automate App Store Connect With Codex and StackOnward CLI](https://stackonward.com/posts/ios-app-store-skill-cli/) · 2026-11-15
-- [How We Automated Daily Video Production With Code and AI](https://stackonward.com/posts/ai-video-editing-pipeline/) · 2026-11-14
-- [What Is Jev AI? It Picks an Agent’s Next Move](https://stackonward.com/posts/jev-system-one-open-source-projects/) · 2026-09-19
-- [Go Live with Payments: From Sandbox Keys to the First Real Order](https://stackonward.com/posts/payment-sandbox-to-production-launch/) · 2026-09-11
 <!-- BLOG-POST-LIST:END -->
 
 ---

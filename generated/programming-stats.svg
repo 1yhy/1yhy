@@ -27,11 +27,11 @@
   <rect class="surface" x="1" y="1" width="998" height="588" rx="18" />
   <text class="kicker" x="42" y="48">GITHUB CONTRIBUTION RHYTHM</text>
   <text class="title" x="42" y="82">过去 365 天的 GitHub 活动</text>
-  <text class="muted" x="958" y="48" text-anchor="end">更新于 2026-12-05</text>
+  <text class="muted" x="958" y="48" text-anchor="end">更新于 2026-12-06</text>
 
   <g transform="translate(42 112)">
     <rect class="track" width="196" height="68" rx="12" />
-    <text class="metric-value" x="16" y="31">8,291</text>
+    <text class="metric-value" x="16" y="31">8,300</text>
     <text class="metric-label" x="16" y="52">Contributions</text>
   </g>
   <g transform="translate(282 112)">
@@ -118,7 +118,7 @@
     <text class="body" x="0" y="11">周一</text>
     <rect class="track" x="46" y="2" width="262" height="10" rx="5" />
     <rect class="bar" x="46" y="2" width="230" height="10" rx="5" />
-    <text class="muted" x="380" y="11" text-anchor="end">1,286 · 16%</text>
+    <text class="muted" x="380" y="11" text-anchor="end">1,286 · 15%</text>
   </g>
   <g transform="translate(520 272)">
     <text class="body" x="0" y="11">周二</text>
@@ -142,19 +142,19 @@
     <text class="body" x="0" y="11">周五</text>
     <rect class="track" x="46" y="2" width="262" height="10" rx="5" />
     <rect class="bar" x="46" y="2" width="221" height="10" rx="5" />
-    <text class="muted" x="380" y="11" text-anchor="end">1,239 · 15%</text>
+    <text class="muted" x="380" y="11" text-anchor="end">1,236 · 15%</text>
   </g>
   <g transform="translate(520 360)">
     <text class="body" x="0" y="11">周六</text>
     <rect class="track" x="46" y="2" width="262" height="10" rx="5" />
     <rect class="bar" x="46" y="2" width="183" height="10" rx="5" />
-    <text class="muted" x="380" y="11" text-anchor="end">1,024 · 12%</text>
+    <text class="muted" x="380" y="11" text-anchor="end">1,026 · 12%</text>
   </g>
   <g transform="translate(520 382)">
     <text class="body" x="0" y="11">周日</text>
     <rect class="track" x="46" y="2" width="262" height="10" rx="5" />
-    <rect class="bar" x="46" y="2" width="142" height="10" rx="5" />
-    <text class="muted" x="380" y="11" text-anchor="end">796 · 10%</text>
+    <rect class="bar" x="46" y="2" width="144" height="10" rx="5" />
+    <text class="muted" x="380" y="11" text-anchor="end">806 · 10%</text>
   </g>
 
   <line class="divider" x1="42" y1="432" x2="958" y2="432" />
