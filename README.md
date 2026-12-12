@@ -99,11 +99,11 @@
 公开发布于 [远栈 StackOnward](https://stackonward.com/) 的最新内容。
 
 <!-- BLOG-POST-LIST:START -->
-- [Browser WASM vs. Server libvips for Image Compression: 31.6% Smaller AVIFs, 215 vs. 960 MiB RAM & Real Codec Pitfalls](https://stackonward.com/posts/browser-wasm-vs-server-libvips-image-compression/) · 2026-12-04
-- [Target-KB Limits, 68% White-Space Padding & Reference Resizing: Real Trade-Offs in Ecommerce Image Pipelines](https://stackonward.com/posts/target-kb-limits-padding-reference-resizing-test/) · 2026-12-04
-- [WebP vs AVIF on 5 Real Product Photos: Why AVIF Won 39.1% on Perfume—and Lost on Coffee Packaging](https://stackonward.com/posts/webp-vs-avif-ecommerce-5-product-photos-test/) · 2026-12-04
-- [iOS App Store Submission Checklist With 187 Checks](https://stackonward.com/posts/ios-app-store-review-checklist/) · 2026-11-15
-- [Automate App Store Connect With Codex and StackOnward CLI](https://stackonward.com/posts/ios-app-store-skill-cli/) · 2026-11-15
+- [Fix "Your Current Account Is Not Eligible for Antigravity": Workspace Rules, Country Association & IDE -1012 Verification](https://stackonward.com/posts/fix-account-not-eligible-for-antigravity-region/) · 2026-12-12
+- [Fix Google Antigravity Stuck on Signing In, Infinite Loading or Callback Timeout Behind VPN & Proxy](https://stackonward.com/posts/fix-antigravity-login-spinning-proxy-tun-setup/) · 2026-12-12
+- [Your First 15 Minutes in Google Antigravity: Global GEMINI.md Rules, Hidden Settings, Layouts & Artifacts](https://stackonward.com/posts/antigravity-first-15-minutes-setup-guide/) · 2026-12-12
+- [How to Download & Install Google Antigravity on Windows, Mac, Linux & CLI (2026)](https://stackonward.com/posts/google-antigravity-download-install-guide/) · 2026-12-11
+- [What Is Google Antigravity in 2026? A Plain-English Guide for Non-Coders & Builders](https://stackonward.com/posts/what-is-google-antigravity-guide/) · 2026-12-11
 <!-- BLOG-POST-LIST:END -->
 
 ---
