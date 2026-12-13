@@ -99,11 +99,11 @@
 公开发布于 [远栈 StackOnward](https://stackonward.com/) 的最新内容。
 
 <!-- BLOG-POST-LIST:START -->
-- [Fix "Your Current Account Is Not Eligible for Antigravity": Workspace Rules, Country Association & IDE -1012 Verification](https://stackonward.com/posts/fix-account-not-eligible-for-antigravity-region/) · 2026-12-12
-- [Fix Google Antigravity Stuck on Signing In, Infinite Loading or Callback Timeout Behind VPN & Proxy](https://stackonward.com/posts/fix-antigravity-login-spinning-proxy-tun-setup/) · 2026-12-12
-- [Your First 15 Minutes in Google Antigravity: Global GEMINI.md Rules, Hidden Settings, Layouts & Artifacts](https://stackonward.com/posts/antigravity-first-15-minutes-setup-guide/) · 2026-12-12
-- [How to Download & Install Google Antigravity on Windows, Mac, Linux & CLI (2026)](https://stackonward.com/posts/google-antigravity-download-install-guide/) · 2026-12-11
-- [What Is Google Antigravity in 2026? A Plain-English Guide for Non-Coders & Builders](https://stackonward.com/posts/what-is-google-antigravity-guide/) · 2026-12-11
+- [Fix "Your Current Account Is Not Eligible for Antigravity": -1008 Country Rules & -1012 Verification](https://stackonward.com/posts/fix-account-not-eligible-for-antigravity-region/) · 2026-12-12
+- [Fix Google Antigravity Stuck on Signing In, Infinite Loading & Proxy Callback Timeouts](https://stackonward.com/posts/fix-antigravity-login-spinning-proxy-tun-setup/) · 2026-12-12
+- [Your First 15 Minutes in Google Antigravity: Global GEMINI.md Rules, Hidden Settings & Artifacts](https://stackonward.com/posts/antigravity-first-15-minutes-setup-guide/) · 2026-12-12
+- [How to Download & Install Google Antigravity on Windows, Mac, Linux & CLI](https://stackonward.com/posts/google-antigravity-download-install-guide/) · 2026-12-11
+- [What Is Google Antigravity? Five Official Surfaces, Knowledge Work View & Free Quota Guide](https://stackonward.com/posts/what-is-google-antigravity-guide/) · 2026-12-11
 <!-- BLOG-POST-LIST:END -->
 
 ---
