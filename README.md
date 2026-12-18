@@ -99,11 +99,11 @@
 公开发布于 [远栈 StackOnward](https://stackonward.com/) 的最新内容。
 
 <!-- BLOG-POST-LIST:START -->
-- [Fix "Your Current Account Is Not Eligible for Antigravity": -1008 Country Rules & -1012 Verification](https://stackonward.com/posts/fix-account-not-eligible-for-antigravity-region/) · 2026-12-12
-- [Fix Google Antigravity Stuck on Signing In, Infinite Loading & Proxy Callback Timeouts](https://stackonward.com/posts/fix-antigravity-login-spinning-proxy-tun-setup/) · 2026-12-12
-- [Your First 15 Minutes in Google Antigravity: Global GEMINI.md Rules, Hidden Settings & Artifacts](https://stackonward.com/posts/antigravity-first-15-minutes-setup-guide/) · 2026-12-12
-- [How to Download & Install Google Antigravity on Windows, Mac, Linux & CLI](https://stackonward.com/posts/google-antigravity-download-install-guide/) · 2026-12-11
-- [What Is Google Antigravity? Five Official Surfaces, Knowledge Work View & Free Quota Guide](https://stackonward.com/posts/what-is-google-antigravity-guide/) · 2026-12-11
+- [Antigravity Quota Limits Explained: Check /usage, Orchestrator Mode, AI Credits & Save 50%](https://stackonward.com/posts/antigravity-quota-reset-usage-check-save-tips/) · 2026-12-16
+- [Gemini App vs Google AI Studio vs Antigravity: 2026 Free Limits, Privacy & Workflow Guide](https://stackonward.com/posts/gemini-vs-google-ai-studio-vs-antigravity/) · 2026-12-16
+- [Google Antigravity Pricing 2026: Free vs AI Pro $19.99 vs Ultra Quotas & Student Guide](https://stackonward.com/posts/google-antigravity-pricing-free-pro-ultra/) · 2026-12-16
+- [Google Antigravity Surfaces Compared: App vs IDE vs VS Code Extension, JetBrains & CLI](https://stackonward.com/posts/antigravity-app-vs-ide-vs-vscode-extension-cli/) · 2026-12-16
+- [How to Use Claude in Google Antigravity: Separate Quotas, Model Setup & ToS Safety Guide](https://stackonward.com/posts/use-claude-models-in-google-antigravity-quotas/) · 2026-12-16
 <!-- BLOG-POST-LIST:END -->
 
 ---
