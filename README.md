@@ -99,11 +99,11 @@
 公开发布于 [远栈 StackOnward](https://stackonward.com/) 的最新内容。
 
 <!-- BLOG-POST-LIST:START -->
+- [OpenAI Skydive Alternatives for Mac, Windows and Linux](https://stackonward.com/posts/openai-skydive-freefall-opensky-deskdive/) · 2026-12-21
 - [Antigravity Quota Limits Explained: Check /usage, Orchestrator Mode, AI Credits & Save 50%](https://stackonward.com/posts/antigravity-quota-reset-usage-check-save-tips/) · 2026-12-16
 - [Gemini App vs Google AI Studio vs Antigravity: 2026 Free Limits, Privacy & Workflow Guide](https://stackonward.com/posts/gemini-vs-google-ai-studio-vs-antigravity/) · 2026-12-16
 - [Google Antigravity Pricing 2026: Free vs AI Pro $19.99 vs Ultra Quotas & Student Guide](https://stackonward.com/posts/google-antigravity-pricing-free-pro-ultra/) · 2026-12-16
 - [Google Antigravity Surfaces Compared: App vs IDE vs VS Code Extension, JetBrains & CLI](https://stackonward.com/posts/antigravity-app-vs-ide-vs-vscode-extension-cli/) · 2026-12-16
-- [How to Use Claude in Google Antigravity: Separate Quotas, Model Setup & ToS Safety Guide](https://stackonward.com/posts/use-claude-models-in-google-antigravity-quotas/) · 2026-12-16
 <!-- BLOG-POST-LIST:END -->
 
 ---
